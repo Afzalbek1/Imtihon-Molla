@@ -18,8 +18,4 @@ This is an eCommerce web application built with Django using the Molla HTML temp
 - HTML
 - CSS
 - Bootstrap
-
-## Installation
-
-Clone the repository:
 # Imtihon-Molla
